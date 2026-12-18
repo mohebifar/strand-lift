@@ -1,0 +1,31 @@
+{
+  "strands": 120000,
+  "frames": 60,
+  "replays": 10,
+  "styles": [
+    "bob",
+    "straight",
+    "wave",
+    "curl"
+  ],
+  "modes": [
+    "raw",
+    "ears",
+    "display",
+    "protect",
+    "motion",
+    "combined",
+    "full"
+  ],
+  "platform": "Windows",
+  "python": "3.12.9",
+  "numpy": "2.5.5",
+  "torch": "2.14.1+cu130",
+  "torch_cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "weights_sha256": "4b4c5771b1817c8510e367779557d9ba19cf255ffb230affebe2f29dee4d10fb",
+  "warmups": 2,
+  "hz": 30,
+  "reference_substeps": 20,
+  "reference_iterations": 64
+}
